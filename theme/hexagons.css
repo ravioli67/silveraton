@@ -1,3 +1,4 @@
+
 :root {
     --hex-size: 60px;
     --hex-gap: 4px;
@@ -29,19 +30,19 @@
 .hexagon-gold {
     background: linear-gradient(
         135deg,
-        #F5D98B,
-        #DDAC40,
-        #B88624
+        #F5D98B 0%,
+        #DDAC40 50%,
+        #B88624 100%
     );
 }
 
 .hexagon-chrome {
     background: linear-gradient(
         135deg,
-        #FFFFFF,
-        #D8DCE0,
-        #858E97,
-        #F4F5F6
+        #FFFFFF 0%,
+        #D8DCE0 30%,
+        #858E97 65%,
+        #F4F5F6 100%
     );
 }
 
@@ -62,6 +63,74 @@
     filter: drop-shadow(0 0 10px rgba(221, 172, 64, 0.8));
 }
 
+.hexagon-metallic {
+    background: linear-gradient(
+        120deg,
+        #FFFFFF 0%,
+        #D8DCE0 20%,
+        #AEB5BC 45%,
+        #F4F5F6 65%,
+        #858E97 85%,
+        #FFFFFF 100%
+    );
+    filter: drop-shadow(0 3px 4px rgba(48, 52, 58, 0.2));
+}
+
+.hexagon-honey {
+    background: linear-gradient(
+        135deg,
+        #F5D98B,
+        #DDAC40 55%,
+        #B88624
+    );
+    filter: drop-shadow(0 2px 5px rgba(221, 172, 64, 0.4));
+}
+
+.hexagon-highlight {
+    position: relative;
+}
+
+.hexagon-highlight::after {
+    content: "";
+    position: absolute;
+    inset: 12% 15%;
+    clip-path: polygon(
+        25% 0%,
+        75% 0%,
+        100% 50%,
+        75% 100%,
+        25% 100%,
+        0% 50%
+    );
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.45),
+        transparent 65%
+    );
+    pointer-events: none;
+}
+
+.hexagon-border-gold {
+    position: relative;
+    background: var(--hex-gold);
+    clip-path: polygon(
+        25% 6.7%,
+        75% 6.7%,
+        100% 50%,
+        75% 93.3%,
+        25% 93.3%,
+        0% 50%
+    );
+}
+
+.hexagon-border-gold::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    background: var(--hex-silver);
+    clip-path: inherit;
+}
+
 .honeycomb {
     display: grid;
     grid-template-columns: repeat(auto-fit, var(--hex-size));
@@ -71,9 +140,9 @@
 .honeycomb-pattern {
     background-color: var(--hex-silver);
     background-image:
-        linear-gradient(30deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%, transparent 74%, var(--hex-shadow) 75%, var(--hex-shadow) 76%, transparent 77%),
-        linear-gradient(150deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%, transparent 74%, var(--hex-shadow) 75%, var(--hex-shadow) 76%, transparent 77%),
-        linear-gradient(90deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%);
+        linear-gradient(30deg, transparent 48%, rgba(174, 181, 188, 0.7) 49%, rgba(174, 181, 188, 0.7) 51%, transparent 52%),
+        linear-gradient(150deg, transparent 48%, rgba(174, 181, 188, 0.7) 49%, rgba(174, 181, 188, 0.7) 51%, transparent 52%),
+        linear-gradient(90deg, transparent 48%, rgba(174, 181, 188, 0.7) 49%, rgba(174, 181, 188, 0.7) 51%, transparent 52%);
     background-size: 50px 86px;
 }
 
@@ -90,10 +159,28 @@
         0% 50%
     );
     cursor: pointer;
+    font: inherit;
     transition: background 200ms ease, transform 200ms ease;
 }
 
 .hexagon-button:hover {
     background: linear-gradient(145deg, #F5D98B, #DDAC40);
     transform: scale(1.05);
+}
+
+.hexagon-button:focus-visible {
+    outline: 3px solid var(--hex-gold);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hexagon-hover,
+    .hexagon-button {
+        transition: none;
+    }
+
+    .hexagon-hover:hover,
+    .hexagon-button:hover {
+        transform: none;
+    }
 }
