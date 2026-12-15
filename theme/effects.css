@@ -1,0 +1,81 @@
+
+:root {
+  --effect-chrome-highlight: rgba(255, 255, 255, 0.85);
+  --effect-chrome-reflection: rgba(255, 255, 255, 0.45);
+  --effect-chrome-shadow: rgba(48, 52, 58, 0.18);
+  --effect-honey-glow: rgba(221, 172, 64, 0.35);
+  --effect-honey-glow-strong: rgba(221, 172, 64, 0.55);
+}
+
+.chrome-reflection {
+  background: linear-gradient(
+    135deg,
+    #F4F5F6 0%,
+    #D8DCE0 30%,
+    #FFFFFF 50%,
+    #AEB5BC 75%,
+    #D8DCE0 100%
+  );
+}
+
+.chrome-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(244, 245, 246, 0.88),
+    rgba(216, 220, 224, 0.72)
+  );
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -1px 2px rgba(48, 52, 58, 0.08),
+    0 4px 12px rgba(48, 52, 58, 0.12);
+}
+
+.honey-glow {
+  box-shadow:
+    0 0 8px var(--effect-honey-glow),
+    0 0 18px rgba(221, 172, 64, 0.15);
+}
+
+.honey-glow-strong {
+  box-shadow:
+    0 0 10px var(--effect-honey-glow-strong),
+    0 0 28px var(--effect-honey-glow);
+}
+
+.honey-highlight {
+  border: 1px solid #DDAC40;
+  box-shadow:
+    inset 0 1px 2px rgba(245, 217, 139, 0.5),
+    0 0 8px rgba(221, 172, 64, 0.2);
+}
+
+.chrome-depth {
+  box-shadow:
+    0 2px 4px rgba(48, 52, 58, 0.08),
+    0 8px 20px rgba(48, 52, 58, 0.12),
+    inset 0 1px 1px rgba(255, 255, 255, 0.9);
+}
+
+.chrome-edge {
+  border: 1px solid rgba(174, 181, 188, 0.7);
+  outline: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.chrome-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.chrome-shine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.55) 48%,
+    transparent 70%
+  );
+  pointer-events: none;
+}
