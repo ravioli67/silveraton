@@ -1,0 +1,52 @@
+:root {
+    --chrome-silver: #D8DCE0;
+    --chrome-bright: #F4F5F6;
+    --chrome-white: #FFFFFF;
+    --chrome-shadow: #AEB5BC;
+    --chrome-dark: #858E97;
+    --honey-gold: #DDAC40;
+    --honey-deep: #B88624;
+    --honey-light: #F5D98B;
+    --honey-amber: #E8A928;
+    --graphite: #30343A;
+    --graphite-light: #454B52;
+    --black: #17191C;
+    --honey-glass: rgba(221, 172, 64, 0.25);
+    --honey-glow: rgba(221, 172, 64, 0.85);
+    --chrome-glass: rgba(244, 245, 246, 0.85);
+    --chrome-transparent: rgba(216, 220, 224, 0.65);
+    --gradient-chrome: linear-gradient(
+        135deg,
+        #F4F5F6,
+        #D8DCE0,
+        #AEB5BC,
+        #F4F5F6
+    );
+    --gradient-honey: linear-gradient(
+        135deg,
+        #F5D98B,
+        #DDAC40,
+        #B88624
+    );
+    --gradient-liquid-metal: linear-gradient(
+        120deg,
+        #FFFFFF 0%,
+        #D8DCE0 20%,
+        #AEB5BC 40%,
+        #F4F5F6 60%,
+        #858E97 80%,
+        #FFFFFF 100%
+    );
+    --background: var(--chrome-silver);
+    --surface: var(--chrome-bright);
+    --surface-highlight: var(--chrome-white);
+
+    --text-primary: var(--graphite);
+    --text-secondary: var(--graphite-light);
+
+    --accent: var(--honey-gold);
+    --accent-hover: var(--honey-deep);
+
+    --border-active: var(--honey-gold);
+    --border-inactive: var(--chrome-shadow);
+}

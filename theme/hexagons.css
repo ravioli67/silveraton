@@ -1,0 +1,99 @@
+:root {
+    --hex-size: 60px;
+    --hex-gap: 4px;
+    --hex-radius: 8px;
+    --hex-border: 2px;
+    --hex-gold: #DDAC40;
+    --hex-silver: #D8DCE0;
+    --hex-highlight: #F4F5F6;
+    --hex-shadow: #AEB5BC;
+    --hex-dark: #30343A;
+}
+
+.hexagon {
+    width: var(--hex-size);
+    aspect-ratio: 1;
+    display: inline-grid;
+    place-items: center;
+    clip-path: polygon(
+        25% 6.7%,
+        75% 6.7%,
+        100% 50%,
+        75% 93.3%,
+        25% 93.3%,
+        0% 50%
+    );
+    background: var(--hex-silver);
+}
+
+.hexagon-gold {
+    background: linear-gradient(
+        135deg,
+        #F5D98B,
+        #DDAC40,
+        #B88624
+    );
+}
+
+.hexagon-chrome {
+    background: linear-gradient(
+        135deg,
+        #FFFFFF,
+        #D8DCE0,
+        #858E97,
+        #F4F5F6
+    );
+}
+
+.hexagon-dark {
+    background: var(--hex-dark);
+}
+
+.hexagon-glow {
+    filter: drop-shadow(0 0 8px rgba(221, 172, 64, 0.75));
+}
+
+.hexagon-hover {
+    transition: transform 250ms ease, filter 250ms ease;
+}
+
+.hexagon-hover:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px rgba(221, 172, 64, 0.8));
+}
+
+.honeycomb {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, var(--hex-size));
+    gap: var(--hex-gap);
+}
+
+.honeycomb-pattern {
+    background-color: var(--hex-silver);
+    background-image:
+        linear-gradient(30deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%, transparent 74%, var(--hex-shadow) 75%, var(--hex-shadow) 76%, transparent 77%),
+        linear-gradient(150deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%, transparent 74%, var(--hex-shadow) 75%, var(--hex-shadow) 76%, transparent 77%),
+        linear-gradient(90deg, transparent 24%, var(--hex-shadow) 25%, var(--hex-shadow) 26%, transparent 27%);
+    background-size: 50px 86px;
+}
+
+.hexagon-button {
+    border: none;
+    color: var(--hex-dark);
+    background: linear-gradient(145deg, #F4F5F6, #AEB5BC);
+    clip-path: polygon(
+        25% 6.7%,
+        75% 6.7%,
+        100% 50%,
+        75% 93.3%,
+        25% 93.3%,
+        0% 50%
+    );
+    cursor: pointer;
+    transition: background 200ms ease, transform 200ms ease;
+}
+
+.hexagon-button:hover {
+    background: linear-gradient(145deg, #F5D98B, #DDAC40);
+    transform: scale(1.05);
+}

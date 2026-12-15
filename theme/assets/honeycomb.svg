@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="208" viewBox="0 0 240 208">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D8DCE0"/>
+      <stop offset="100%" stop-color="#AEB5BC"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5D98B"/>
+      <stop offset="50%" stop-color="#DDAC40"/>
+      <stop offset="100%" stop-color="#B88624"/>
+    </linearGradient>
+    <pattern id="honeycomb" width="80" height="138.56" patternUnits="userSpaceOnUse">
+      <polygon points="40,1 79,23.5 79,68.5 40,91 1,68.5 1,23.5" fill="url(#silver)" stroke="url(#gold)" stroke-width="2"/>
+      <polygon points="0,70.28 39,92.78 39,137.78 0,160.28 -39,137.78 -39,92.78" fill="url(#silver)" stroke="url(#gold)" stroke-width="2"/>
+      <polygon points="80,70.28 119,92.78 119,137.78 80,160.28 41,137.78 41,92.78" fill="url(#silver)" stroke="url(#gold)" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="240" height="208" fill="#F4F5F6"/>
+  <rect width="240" height="208" fill="url(#honeycomb)"/>
+</svg>
